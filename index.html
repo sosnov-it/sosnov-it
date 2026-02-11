@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sosnov-IT | Profesjonell Nettside på 24 Timer - Gratis Prototype</title>
+    <meta name="description" content="Få din profesjonelle nettside på 24 timer. Gratis prototype uten risiko. Веб-студия для малого бизнеса i Norge. Se resultatet før du betaler!">
+    <meta name="keywords" content="nettside utvikler, веб-студия, профессиональный сайт, gratis prototype, разработка сайтов, веб-дизайн, nettside для бизнеса">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader-content">
+            <div class="preloader-logo">
+                <span class="logo-red">SOSNOV</span> <span class="logo-white">IT</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigasjon -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="/" class="logo" onclick="event.preventDefault(); location.reload();"><span class="logo-red">SOSNOV</span> <span class="logo-white">IT</span></a>
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="#hvorfor">Hvorfor oss</a></li>
+                    <li><a href="#prosess">Prosess</a></li>
+                    <li><a href="#garantier">Garantier</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+                <a href="#kontakt" class="btn-primary">Gratis Prototype →</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <canvas class="hero-particles" id="heroParticles"></canvas>
+        <div class="hero-glow-orb hero-glow-orb-1"></div>
+        <div class="hero-glow-orb hero-glow-orb-2"></div>
+        <div class="hero-glow-orb hero-glow-orb-3"></div>
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <div class="hero-badge hero-reveal"><span class="badge-dot"></span> Moderne Webutvikling</div>
+                    <h1 class="hero-heading-animated" data-text="Se din nettside før du betaler en krone"></h1>
+                    <p class="hero-subtitle hero-reveal">Få en profesjonell, konverterende nettside på <span class="highlight-number">24</span> <span class="highlight-text">timer</span> — helt gratis og uten forpliktelse. Hvis du ikke er fornøyd, koster det deg ingenting.</p>
+
+                    <div class="hero-benefits hero-reveal">
+                        <div class="benefit-item">
+                            <span class="benefit-icon">✓</span>
+                            <span>Gratis prototype på 24t</span>
+                        </div>
+                        <div class="benefit-item">
+                            <span class="benefit-icon">✓</span>
+                            <span>Ingen risiko, ingen kredittkort</span>
+                        </div>
+                        <div class="benefit-item">
+                            <span class="benefit-icon">✓</span>
+                            <span>100% tilfredshet garantert</span>
+                        </div>
+                    </div>
+
+                    <div class="hero-cta-group hero-reveal">
+                        <a href="#kontakt" class="btn-hero">
+                            <span class="btn-hero-text">Bestill gratis prototype</span>
+                            <span class="btn-hero-arrow">→</span>
+                            <span class="btn-hero-glow"></span>
+                        </a>
+                        <a href="#prosess" class="btn-secondary">Se hvordan det fungerer</a>
+                    </div>
+
+                    <p class="hero-trust hero-reveal"><svg class="trust-lock-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg> Ingen skjulte kostnader • Ingen forpliktelse</p>
+                </div>
+
+                <div class="hero-animation" id="heroMockupArea">
+                    <div class="stages-timeline-compact">
+                        <div class="stage-item-compact active" data-stage="1">
+                            <div class="stage-circle-compact">
+                                <span class="stage-number">1</span>
+                                <span class="stage-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></span>
+                            </div>
+                            <div class="stage-text">
+                                <h4>Prototype</h4>
+                                <p>Gratis</p>
+                            </div>
+                        </div>
+                        <div class="stage-line-compact">
+                            <div class="stage-line-progress-compact">
+                                <span class="stage-line-dot"></span>
+                            </div>
+                        </div>
+                        <div class="stage-item-compact" data-stage="2">
+                            <div class="stage-circle-compact">
+                                <span class="stage-number">2</span>
+                                <span class="stage-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span>
+                            </div>
+                            <div class="stage-text">
+                                <h4>Tilbud</h4>
+                                <p>Gjennomgå</p>
+                            </div>
+                        </div>
+                        <div class="stage-line-compact">
+                            <div class="stage-line-progress-compact">
+                                <span class="stage-line-dot"></span>
+                            </div>
+                        </div>
+                        <div class="stage-item-compact" data-stage="3">
+                            <div class="stage-circle-compact">
+                                <span class="stage-number">3</span>
+                                <span class="stage-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+                            </div>
+                            <div class="stage-text">
+                                <h4>Nettside</h4>
+                                <p>Live</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="browser-mockup-compact" id="browserMockup3D">
+                        <div class="browser-header-compact">
+                            <div class="browser-dots-compact">
+                                <span class="dot-compact red"></span>
+                                <span class="dot-compact yellow"></span>
+                                <span class="dot-compact green"></span>
+                            </div>
+                            <div class="browser-url-compact">
+                                <svg class="browser-lock" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#28ca42" stroke-width="2.5"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+                                <span class="browser-url-text" id="browserUrlText">din-bedrift.no</span>
+                                <span class="browser-url-cursor"></span>
+                            </div>
+                            <div class="browser-loading-bar">
+                                <div class="browser-loading-progress"></div>
+                            </div>
+                        </div>
+                        <div class="browser-content-compact">
+                            <div class="mockup-section mockup-hero-section">
+                                <div class="mockup-title-bar"></div>
+                                <div class="mockup-text-lines">
+                                    <div class="mockup-text-line"></div>
+                                    <div class="mockup-text-line short"></div>
+                                </div>
+                                <div class="mockup-cta-button">
+                                    <span class="mockup-button-text"></span>
+                                </div>
+                            </div>
+
+                            <div class="mockup-section mockup-features">
+                                <div class="mockup-feature-card">
+                                    <div class="mockup-feature-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgba(255,45,45,0.8)" stroke-width="2" stroke-linecap="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+                                </div>
+                                <div class="mockup-feature-card">
+                                    <div class="mockup-feature-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgba(255,45,45,0.8)" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div>
+                                </div>
+                                <div class="mockup-feature-card">
+                                    <div class="mockup-feature-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgba(255,45,45,0.8)" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg></div>
+                                </div>
+                            </div>
+
+                            <div class="mockup-section mockup-content">
+                                <div class="mockup-content-block">
+                                    <div class="mockup-content-line"></div>
+                                    <div class="mockup-content-line medium"></div>
+                                    <div class="mockup-content-line short"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mockup-reflection"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof -->
+    <section class="social-proof">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">24t</div>
+                    <div class="stat-label">Gratis prototype</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Tilfredshet garanti</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">0 kr</div>
+                    <div class="stat-label">Ingen risiko</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">&lt;1 uke</div>
+                    <div class="stat-label">Ferdig nettside</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problemer (Problem-Agitate) -->
+    <section class="problems-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge"><span class="badge-dot"></span> Det Største Problemet</div>
+                <h2>Trenger du virkelig en nettside?</h2>
+                <p class="section-subtitle">La oss være ærlige — det er dyrt, tidkrevende, og risikabelt.</p>
+            </div>
+
+            <div class="problems-grid">
+                <div class="problem-item">
+                    <div class="problem-number">01</div>
+                    <h3>Du kaster bort penger på nettsider som ikke konverterer</h3>
+                    <p>De fleste webbyr ær tar 30 000–100 000 kr for en nettside som ser pen ut, men gir <strong>null salg</strong>. Du betaler først, håper på det beste — og ender opp skuffet.</p>
+                </div>
+
+                <div class="problem-item">
+                    <div class="problem-number">02</div>
+                    <h3>Du ser ingenting før du betaler</h3>
+                    <p>Traditionelle webbyråer viser deg mockups og løfter. Men når nettsiden er ferdig? <strong>For sent å endre.</strong> Pengene er borte, og du er låst inne.</p>
+                </div>
+
+                <div class="problem-item">
+                    <div class="problem-number">03</div>
+                    <h3>Konkurrentene tar kundene dine AKKURAT NÅ</h3>
+                    <p>Mens du venter 3–6 måneder på nettsiden din, mister du <strong>tusenvis av kroner</strong> hver dag. Kunder finner konkurrenten din på Google — og kjøper fra dem.</p>
+                </div>
+            </div>
+
+            <div class="agitate-box">
+                <h3>⚠️ Hvert sekund du venter koster deg kunder</h3>
+                <p>97% av forbrukere søker online før de kjøper. Hvis de ikke finner <em>deg</em> — finner de konkurrenten din.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Løsning (Solution) -->
+    <section id="hvorfor" class="solution-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge"><span class="badge-dot"></span> Hvorfor Oss</div>
+                <h2>Derfor velger smartere bedrifter <span class="logo-red">Sosnov</span>-IT</h2>
+                <p class="section-subtitle">Ingen risiko. Ingen skjulte kostnader. Se nøyaktig hva du får før du betaler.</p>
+            </div>
+
+            <div class="usp-grid">
+                <div class="usp-card featured animate-on-scroll">
+                    <div class="usp-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent-red)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+                    <h3>Gratis Prototype på 24 Timer</h3>
+                    <p>Du ser <strong>nøyaktig</strong> hvordan nettsiden din vil se ut — før du betaler en eneste krone. Liker du ikke resultatet? Ingen problem. Det koster deg ingenting.</p>
+                    <div class="usp-highlight">✓ Helt risikofritt</div>
+                </div>
+
+                <div class="usp-card animate-on-scroll">
+                    <div class="usp-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent-red)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div>
+                    <h3>Konverterende Design</h3>
+                    <p>Vi bygger ikke bare "pene" nettsider. Vi bygger <strong>salgsmaskiner</strong> som gjør besøkende til betalende kunder. Hver piksel er optimalisert for konvertering.</p>
+                </div>
+
+                <div class="usp-card animate-on-scroll">
+                    <div class="usp-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent-red)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 00-2.91-.09z"/><path d="M12 15l-3-3a22 22 0 012-3.95A12.88 12.88 0 0122 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 01-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg></div>
+                    <h3>Lynrask Levering</h3>
+                    <p>Glem 3–6 måneders ventetid. Du får din profesjonelle nettside live på <strong>under 1 uke</strong>. Begynn å få kunder allerede i morgen.</p>
+                </div>
+
+                <div class="usp-card animate-on-scroll">
+                    <div class="usp-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent-red)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l4 6-10 13L2 9z"/><path d="M11 3l1 10"/><path d="M2 9h20"/><path d="M6 3l5 6"/><path d="M18 3l-5 6"/></svg></div>
+                    <h3>Premium Kvalitet til Ærlig Pris</h3>
+                    <p>Profesjonell kvalitet til en brøkdel av hva tradisjonelle byråer tar. Ingen skjulte kostnader, ingen unødvendige funksjoner. Bare det du trenger.</p>
+                </div>
+
+                <div class="usp-card animate-on-scroll">
+                    <div class="usp-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent-red)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg></div>
+                    <h3>100% Tilfredshet Garanti</h3>
+                    <p>Hvis du ikke er <em>fullstendig fornøyd</em> med prototypen, går vi ikke videre. Du betaler kun når du er trygg på at dette er riktig for deg.</p>
+                </div>
+
+                <div class="usp-card animate-on-scroll">
+                    <div class="usp-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent-red)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></div>
+                    <h3>Din Personlige Partner</h3>
+                    <p>Én kontaktperson fra start til slutt. Ikke vær en nummer i køen. Vi behandler din bedrift som vår egen.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prosess (Transparent Process) -->
+    <section id="prosess" class="process-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge"><span class="badge-dot"></span> Slik Fungerer Det</div>
+                <h2>Din nettside på 3 enkle steg</h2>
+                <p class="section-subtitle">100% transparent. Ingen overraskelser.</p>
+            </div>
+
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Fyll ut 2-minutters briefing</h3>
+                        <p>Fortell oss om bedriften din, hvem kundene dine er, og hva du vil oppnå. Det tar mindre enn 2 minutter.</p>
+                        <div class="step-time">⏱️ 2 minutter</div>
+                    </div>
+                </div>
+
+                <div class="process-arrow">→</div>
+
+                <div class="process-step">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Motta gratis prototype på 24 timer</h3>
+                        <p>Vi bygger en <strong>fungerende prototype</strong> av nettsiden din — helt gratis. Se nøyaktig hvordan den ser ut, fungerer, og konverterer.</p>
+                        <div class="step-time">⏱️ 24 timer</div>
+                    </div>
+                </div>
+
+                <div class="process-arrow">→</div>
+
+                <div class="process-step">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Bestem deg — helt uten risiko</h3>
+                        <p>Liker du prototypen? Perfekt — vi går videre og lanserer nettsiden din. Ikke fornøyd? Ingen problem, det koster deg ingenting.</p>
+                        <div class="step-time">⏱️ Du bestemmer</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="process-guarantee">
+                <h3>🔒 Vår Løfte til Deg</h3>
+                <p>Du betaler kun hvis du elsker prototypen. Ingen kredittkort. Ingen risiko. Ingen forpliktelse.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Målgruppe -->
+    <section class="audience-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge"><span class="badge-dot"></span> For Hvem</div>
+                <h2>Er dette riktig for deg?</h2>
+                <p class="section-subtitle">Vi hjelper ambisiøse bedrifter som ønsker å vokse online — raskt og risikofritt.</p>
+            </div>
+
+            <div class="audience-grid">
+                <div class="audience-card">
+                    <div class="audience-icon">🔨</div>
+                    <h3>Håndverkere & Entreprenører</h3>
+                    <p>Elektriker, rørlegger, snekker, maler? Kundene dine søker på Google <em>akkurat nå</em>. Vis dem hvorfor de skal velge deg — ikke konkurrenten.</p>
+                    <div class="audience-example">Eks: Elektrikere i Oslo, Byggfirma Bergen</div>
+                </div>
+
+                <div class="audience-card">
+                    <div class="audience-icon">🚀</div>
+                    <h3>Gründere & Startups</h3>
+                    <p>Launch raskt. Test markedet. Få dine første kunder uten å kaste bort 6 måneder og 100 000 kr på en nettside.</p>
+                    <div class="audience-example">Eks: SaaS, Konsulenter, Coaching</div>
+                </div>
+
+                <div class="audience-card">
+                    <div class="audience-icon">💼</div>
+                    <h3>Små & Mellomstore Bedrifter</h3>
+                    <p>Gjør opp for tapt tid. Konkurrentene dine selger allerede online — det er på tide at du gjør det samme.</p>
+                    <div class="audience-example">Eks: Butikker, Restauranter, Klinikker</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Garantier -->
+    <section id="garantier" class="guarantee-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge"><span class="badge-dot"></span> Trygghet & Tillit</div>
+                <h2>Hvorfor dette er 100% risikofritt</h2>
+            </div>
+
+            <div class="guarantee-shield-wrapper">
+                <div class="guarantee-shield">
+                    <svg class="shield-ring" width="120" height="120" viewBox="0 0 120 120">
+                        <circle cx="60" cy="60" r="54" fill="none" stroke="rgba(255,45,45,0.2)" stroke-width="2" stroke-dasharray="6 4"/>
+                    </svg>
+                    <svg class="shield-icon" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="var(--accent-red)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        <polyline points="9 12 11 14 15 10"/>
+                    </svg>
+                </div>
+            </div>
+
+            <div class="guarantee-grid">
+                <div class="guarantee-item animate-on-scroll">
+                    <div class="guarantee-icon-wrap">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent-red)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                    </div>
+                    <h3>Gratis Prototype Garanti</h3>
+                    <p>Du får en fullverdig prototype helt gratis. Liker du den ikke? Du skylder oss ingenting.</p>
+                </div>
+
+                <div class="guarantee-item animate-on-scroll">
+                    <div class="guarantee-icon-wrap">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent-red)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    </div>
+                    <h3>Ingen Skjulte Kostnader</h3>
+                    <p>Prisen vi avtaler er prisen du betaler. Ingen overraskelser, ingen ekstra regninger.</p>
+                </div>
+
+                <div class="guarantee-item animate-on-scroll">
+                    <div class="guarantee-icon-wrap">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent-red)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0114.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0020.49 15"/></svg>
+                    </div>
+                    <h3>100% Tilfredshet Garanti</h3>
+                    <p>Hvis du ikke er fullstendig fornøyd med sluttresultatet, jobber vi videre til du er — uten ekstra kostnad.</p>
+                </div>
+
+                <div class="guarantee-item animate-on-scroll">
+                    <div class="guarantee-icon-wrap">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent-red)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+                    </div>
+                    <h3>Levering Innen Avtalt Tid</h3>
+                    <p>Vi leverer når vi lover. Blir vi forsinket? Du får rabatt. Så enkelt er det.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge"><span class="badge-dot"></span> Ofte Stilte Spørsmål</div>
+                <h2>Alt du trenger å vite</h2>
+            </div>
+
+            <div class="faq-accordion">
+                <div class="faq-item" aria-expanded="false">
+                    <button class="faq-question">
+                        <span>Koster prototypen virkelig ingenting?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Ja, 100% gratis. Ingen kredittkort, ingen forpliktelse. Du ser nøyaktig hva du får før du bestemmer deg.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" aria-expanded="false">
+                    <button class="faq-question">
+                        <span>Hvor lang tid tar det å få prototypen?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>24 timer etter at du har sendt inn briefingen. Vi jobber raskt fordi vi vet at tiden din er verdifull.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" aria-expanded="false">
+                    <button class="faq-question">
+                        <span>Hva hvis jeg ikke liker prototypen?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Da er vi ferdige — uten kostnad for deg. Ingen press, ingen awkward samtaler. Enkelt og greit.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" aria-expanded="false">
+                    <button class="faq-question">
+                        <span>Hva koster en fullverdig nettside?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Prisen avhenger av prosjektet. Du får et tydelig tilbud sammen med prototypen — uten forpliktelse og uten overraskelser.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" aria-expanded="false">
+                    <button class="faq-question">
+                        <span>Hvor lang tid tar det å lansere nettsiden?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Under 1 uke fra du godkjenner prototypen. Ikke måneder — dager.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" aria-expanded="false">
+                    <button class="faq-question">
+                        <span>Kan jeg endre noe etter lansering?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Selvfølgelig! Vi tilbyr vedlikeholdspakker, eller du kan gjøre endringer selv. Du eier nettsiden 100%.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" aria-expanded="false">
+                    <button class="faq-question">
+                        <span>Hva inkluderer nettsiden?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Responsivt design, SEO-optimalisering, hosting, SSL-sertifikat, kontaktskjema, Google Analytics. Alt du trenger.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" aria-expanded="false">
+                    <button class="faq-question">
+                        <span>Hvorfor er dere så mye raskere enn andre?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Smarte verktøy + 10+ års erfaring. Vi kutter vekk unødvendig byråkrati og leverer resultater raskere enn noen andre.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta-section">
+        <div class="container">
+            <div class="cta-box">
+                <h2>Klar til å se din nettside — gratis?</h2>
+                <p>Start din digitale reise i dag. Ingen risiko, ingen forpliktelse.</p>
+
+                <div class="cta-benefits-inline">
+                    <span>✓ Gratis prototype på 24t</span>
+                    <span>✓ Ingen risiko</span>
+                    <span>✓ Ingen kredittkort</span>
+                </div>
+
+                <a href="#kontakt" class="btn-cta-large">Bestill gratis prototype nå →</a>
+                <p class="cta-disclaimer">🔒 100% risikofritt • Ingen forpliktelse</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontakt -->
+    <section id="kontakt" class="contact-section">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-badge">⚡ Få svar innen 2 timer</div>
+                    <h2>Bestill din gratis prototype</h2>
+                    <p class="contact-desc">Fyll ut skjemaet, så kontakter vi deg innen 2 timer. Vi sender deg en prototype innen 24 timer — helt gratis.</p>
+
+                    <div class="trust-indicators">
+                        <div class="trust-item">
+                            <span class="trust-icon">✓</span>
+                            <span>Ingen kredittkort nødvendig</span>
+                        </div>
+                        <div class="trust-item">
+                            <span class="trust-icon">✓</span>
+                            <span>Svar innen 2 timer</span>
+                        </div>
+                        <div class="trust-item">
+                            <span class="trust-icon">✓</span>
+                            <span>100% gratis prototype</span>
+                        </div>
+                    </div>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-label">📧 E-post</span>
+                            <a href="mailto:info@sosnov-it.no">info@sosnov-it.no</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label">📞 Telefon</span>
+                            <a href="tel:+4748674181">+47 48 67 41 81</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label">📍 Lokasjon</span>
+                            <span>Namsos, Trøndelag Norge</span>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label>Ditt navn *</label>
+                        <input type="text" name="name" placeholder="F.eks. Ola Nordmann" required>
+                    </div>
+                    <div class="form-group">
+                        <label>E-post *</label>
+                        <input type="email" name="email" placeholder="ola@bedrift.no" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Telefon *</label>
+                        <input type="tel" name="phone" placeholder="+47 123 45 678" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Bedriftens navn</label>
+                        <input type="text" name="company" placeholder="F.eks. Nordmann Elektro AS">
+                    </div>
+                    <div class="form-group">
+                        <label>Hva ønsker du å oppnå? *</label>
+                        <textarea name="message" placeholder="F.eks. 'Jeg trenger en nettside som kan ta imot bestillinger og vise frem mine tjenester...'" rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Bestill gratis prototype →</button>
+                    <p class="form-disclaimer">Vi svarer innen 2 timer. Ingen spam, ingen salgspress.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-red">SOSNOV</span> <span class="logo-white">IT</span>
+                    </div>
+                    <p class="footer-desc">Profesjonelle nettsider for ambisiøse bedrifter. Gratis prototype på 24 timer.</p>
+                    <div class="footer-social">
+                        <a href="mailto:info@sosnov-it.no">info@sosnov-it.no</a>
+                        <a href="tel:+4748674181">+47 48 67 41 81</a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Tjenester</h4>
+                    <ul>
+                        <li><a href="#hvorfor">Hvorfor oss</a></li>
+                        <li><a href="#prosess">Prosess</a></li>
+                        <li><a href="#garantier">Garantier</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Bedrift</h4>
+                    <ul>
+                        <li><a href="#kontakt">Kontakt oss</a></li>
+                        <li><a href="#hvorfor">Om oss</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Kontakt</h4>
+                    <p>Namsos, Trøndelag<br>Norge</p>
+                    <p>info@sosnov-it.no</p>
+                    <p>+47 48 67 41 81</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Sosnov-IT. Alle rettigheter reservert.</p>
+                <p>Profesjonelle nettsider for små bedrifter • Gratis prototype på 24 timer</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
